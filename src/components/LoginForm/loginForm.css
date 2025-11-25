@@ -1,0 +1,11 @@
+.box-wrapper{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+.form-header{
+    font-weight: 700;
+    text-align: center;
+    font-size: 18px;
+}

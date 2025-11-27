@@ -40,3 +40,13 @@
 .read-the-docs {
   color: #888;
 }
+
+.text-field{
+  border: 1px solid red;
+  border-radius: 5px;
+}
+
+.form-control input{
+  border: 1px solid blue;
+  border-radius: 5px;
+}
